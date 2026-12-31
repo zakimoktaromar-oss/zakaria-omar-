@@ -1,0 +1,6 @@
+{
+  "name": "Maison Véra — Prêt-à-Porter Féminin",
+  "description": "Boutique en ligne de prêt-à-porter féminin chic, sobre et moderne. Collection capsule, tailles disponibles, commande directe et inscription cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
